@@ -37,7 +37,7 @@ RtAv_AU2_package/
 
 詳しい使い方・パラメータの意味は各 .anm2 ファイル冒頭のコメントと、以下のドキュメントを参照してください。
 
-- ドキュメント: https://scrapbox.io/nanikani-shugo/RtAv_AU2
+- ドキュメント: 現在編集中。その間本家を読んでください　https://t.co/giXKyXkXw1
 
 ## 実装メモ（RtAv2からの主な変更点）
 
